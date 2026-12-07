@@ -1,0 +1,10 @@
+---
+title: "my_first_blog"
+date: "December 7, 2026"
+editor: source
+---
+
+## This is a blog post!
+with text
+
+![](../profpic.jpg/)

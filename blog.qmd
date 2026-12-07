@@ -1,0 +1,6 @@
+---
+title: "Untitled"
+listing:
+  contents: posts
+editor: source
+---
