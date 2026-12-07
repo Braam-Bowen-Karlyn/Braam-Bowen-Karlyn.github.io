@@ -5,7 +5,7 @@ subtitle: "Environmental Chemist"
 image: profpic.jpg
 image-alt: "Photo of a door partially open revealing a green landscape"
 about: # https://quarto.org/docs/websites/website-about.html
-  template: jalla
+  template: trestles
   links:
     - icon: github
       text: Github
