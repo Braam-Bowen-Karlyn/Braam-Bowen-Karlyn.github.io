@@ -6,5 +6,3 @@ editor: source
 
 ## This is a blog post!
 with text
-
-![](../profpic.jpg/)
